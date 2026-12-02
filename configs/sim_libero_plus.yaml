@@ -1,0 +1,75 @@
+# @package _global_
+
+defaults:
+  - train
+  - override /task: libero
+  - _self_
+
+ckpt: null
+gpu_id: 0
+
+model:
+  load_text_encoder: true
+  skip_dit_load_from_pretrain: true
+  action_dit_pretrained_path: null
+
+EVALUATION:
+  task_suite_name: libero_spatial
+  task_id: 0
+  task_order_index: 0
+  num_trials: 1
+  output_dir: ./evaluate_results/libero_plus/${hydra:runtime.choices.task}/${now:%Y%m%d_%H%M%S}
+
+  # Runtime behavior
+  env_num: 1
+  num_steps_wait: 30
+  replan_steps: 10
+  binarize_gripper: true
+  use_action_ensembler: false
+  visualize_future_video: false
+
+  # Optional action-token -> first-frame vision-token attention visualization.
+  # Set save_attention_maps=true to enable. A max of 0 means unlimited maps.
+  save_attention_maps: false
+  attention_last_n_layers: 1
+  attention_alpha: 0.55
+  attention_colormap: turbo
+  attention_save_every: 1
+  attention_max_maps_per_episode: 1
+
+  # Action inference
+  action_horizon: null
+  num_inference_steps: ${eval_num_inference_steps}
+  sigma_shift: null
+  text_cfg_scale: 1.0
+  negative_prompt: ""
+  rand_device: cpu
+  tiled: false
+  # Latent-WAM inference ablation: none | gaussian | zero.
+  latent_action_perturbation: none
+  latent_action_noise_std: 1.0
+
+  # Optional external inputs
+  dataset_stats_path: checkpoints/libero_dataset_stats.json
+  device: cuda
+
+MULTIRUN:
+  create_only: false
+  task_file: null
+  task_suite_names:
+    - libero_spatial
+    - libero_object
+    - libero_goal
+    - libero_10
+  task_start: 0
+  # LIBERO-plus suites are very large; set null explicitly for a full sweep.
+  task_limit: 1
+  num_gpus: 8
+  max_tasks_per_gpu: 1
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

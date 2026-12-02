@@ -1,0 +1,13 @@
+# Local assets and run outputs
+/checkpoints/
+/data/
+/runs/
+/evaluate_results/
+/outputs/
+/third_party/LIBERO-plus/
+*.log
+__pycache__/
+*.py[cod]
+*.egg-info/
+.hydra/
+.wandb/
