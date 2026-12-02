@@ -90,21 +90,14 @@
     .nav-links a:hover, .nav-links a:focus-visible { color: var(--violet); }
 
     .hero { padding: 92px 0 70px; text-align: center; }
-    .hero-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 13px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      color: var(--ink-soft);
-      background: rgba(255,255,255,.72);
-      font-size: .78rem;
+    .conference {
+      margin: 24px 0 0;
+      color: var(--violet);
+      font-size: clamp(1.5rem, 2.5vw, 1.9rem);
       font-weight: 800;
-      letter-spacing: .08em;
-      text-transform: uppercase;
+      letter-spacing: .04em;
+      line-height: 1.3;
     }
-    .hero-kicker::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 0 5px rgba(120,190,194,.18); }
     h1 {
       max-width: 1180px;
       margin: 28px auto 20px;
@@ -381,17 +374,15 @@
   <main id="top">
     <header class="hero">
       <div class="shell">
-        <div class="hero-kicker">Efficient world action models</div>
         <h1 aria-label="Latent Action as Intention Enables Efficient Future Imagination for World Action Models"><span class="title-line">Latent Action as <span class="accent">Intention</span> Enables Efficient</span><span class="title-line">Future Imagination for World Action Models</span></h1>
         <p class="hero-subtitle"><span class="subtitle-line">LAWA keeps the benefits of test-time future imagination while replacing expensive</span><span class="subtitle-line">future-observation generation with compact, executable latent intentions.</span></p>
-        <p class="authors" aria-label="Authors"><a href="https://getterupper.github.io/" target="_blank" rel="noopener noreferrer">Xiang Li</a><sup>1,2,4*</sup>, <a href="https://scholar.google.com/citations?hl=en&amp;user=anGhGdYAAAAJ" target="_blank" rel="noopener noreferrer">Yupeng Zheng</a><sup>3*†‡</sup>, <a href="https://scholar.google.com/citations?hl=en&amp;user=W-msX90AAAAJ" target="_blank" rel="noopener noreferrer">Songen Gu</a><sup>5*</sup>, Huailiang Ma<sup>6*</sup>, Feng Yu<sup>7</sup>, <a href="https://mrsecant.github.io" target="_blank" rel="noopener noreferrer">Yuhang Zheng</a><sup>8</sup>,<br>Xian Nie<sup>7</sup>, Shanshuai Yuan<sup>4,5</sup>, Yujie Zang<sup>8</sup>, <a href="https://ericlee0224.github.io" target="_blank" rel="noopener noreferrer">Weize Li</a><sup>8</sup>, Shuai Tian<sup>3</sup>, Moyang Liu<sup>9</sup>,<br><a href="https://air.tsinghua.edu.cn/en/info/1046/1188.htm" target="_blank" rel="noopener noreferrer">Ya-Qin Zhang</a><sup>2</sup>, <a href="https://wenchaoding.github.io/personal/index.html" target="_blank" rel="noopener noreferrer">Wenchao Ding</a><sup>4†</sup></p>
+        <p class="authors" aria-label="Authors"><a href="https://getterupper.github.io/" target="_blank" rel="noopener noreferrer">Xiang Li</a><sup>1,2,4*</sup>, <a href="https://scholar.google.com/citations?hl=en&amp;user=anGhGdYAAAAJ" target="_blank" rel="noopener noreferrer">Yupeng Zheng</a><sup>3*†‡</sup>, <a href="https://scholar.google.com/citations?hl=en&amp;user=W-msX90AAAAJ" target="_blank" rel="noopener noreferrer">Songen Gu</a><sup>5*</sup>, <a href="https://huailiangma.github.io/" target="_blank" rel="noopener noreferrer">Huailiang Ma</a><sup>6*</sup>, Feng Yu<sup>7</sup>, <a href="https://mrsecant.github.io" target="_blank" rel="noopener noreferrer">Yuhang Zheng</a><sup>8</sup>,<br>Xian Nie<sup>7</sup>, Shanshuai Yuan<sup>4,5</sup>, Yujie Zang<sup>8</sup>, <a href="https://ericlee0224.github.io" target="_blank" rel="noopener noreferrer">Weize Li</a><sup>8</sup>, Shuai Tian<sup>3</sup>, Moyang Liu<sup>9</sup>,<br><a href="https://air.tsinghua.edu.cn/en/info/1046/1188.htm" target="_blank" rel="noopener noreferrer">Ya-Qin Zhang</a><sup>2</sup>, <a href="https://wenchaoding.github.io/personal/index.html" target="_blank" rel="noopener noreferrer">Wenchao Ding</a><sup>4†</sup></p>
         <p class="affiliations" aria-label="Affiliations"><span><sup>1</sup>CollegeAI, THU</span><span><sup>2</sup>AIR, THU</span><span><sup>3</sup>CASIA</span><span><sup>4</sup>TARS Robotics</span><span><sup>5</sup>FDU</span><span><sup>6</sup>Southeast University</span><span><sup>7</sup>SJTU</span><span><sup>8</sup>NUS</span><span><sup>9</sup>BUAA</span></p>
         <p class="author-notes"><sup>*</sup> Equal contribution · <sup>†</sup> Corresponding author · <sup>‡</sup> Project leader</p>
+        <p class="conference">AAAI 2027</p>
         <div class="hero-actions">
-          <a class="button primary" href="#method">Explore the method</a>
-          <a class="button secondary" href="#results">View results</a>
           <a class="button secondary" href="https://arxiv.org/abs/2608.24882" target="_blank" rel="noopener noreferrer">ArXiv</a>
-          <a class="button secondary" href="https://github.com/getterupper/LAWA" target="_blank" rel="noopener noreferrer">Code (coming soon)</a>
+          <a class="button secondary" href="https://github.com/getterupper/LAWA" target="_blank" rel="noopener noreferrer">Code</a>
         </div>
 
         <figure class="teaser-stage">
