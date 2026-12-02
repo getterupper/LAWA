@@ -1,8 +1,10 @@
 # LAWA
 
-**Latent Action as Intention Enables Efficient Future Imagination for World Action Models**
-
-[Paper](https://arxiv.org/pdf/2608.24882) · [Project page](https://getterupper.github.io/LAWA/)
+> **Latent Action as Intention Enables Efficient Future Imagination for World Action Models**
+>
+> AAAI 2027
+> 
+> [Paper](https://arxiv.org/pdf/2608.24882) · [Project page](https://getterupper.github.io/LAWA/)
 
 We present **LAWA**, a WAM architecture that treats compact latent actions as future intentions, enabling efficient test-time future imagination without generating future observations.
 
